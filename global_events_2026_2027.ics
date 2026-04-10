@@ -3,14 +3,14 @@ VERSION:2.0
 PRODID:-//Grok xAI//Streamlined Global Events Calendar 2026-2027//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Streamlined Major Global Events 2026-2027
+X-WR-CALNAME:Major Global Events 2026-2027
 X-WR-TIMEZONE:UTC
 
 BEGIN:VEVENT
 UID:ST-FRANCIS-JUBILEE-2026@Grok
 DTSTAMP:20260410T201400Z
 DTSTART;VALUE=DATE:20260110
-DTEND;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20260110
 SUMMARY:Jubilee Year of St. Francis
 DESCRIPTION:Special Catholic Jubilee Year (800th anniversary of St. Francis of Assisi's death) emphasizing peace, poverty, and spiritual renewal with worldwide observances.
 LOCATION:Worldwide (centered in Assisi, Italy)
