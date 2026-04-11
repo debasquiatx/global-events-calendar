@@ -1,0 +1,60 @@
+name: Weekly Grok Event Discovery
+
+on:
+  schedule:
+    - cron: '0 9 * * 1'  # Every Monday at 9 AM UTC
+  workflow_dispatch:
+
+jobs:
+  update-calendar:
+    runs-on: ubuntu-latest
+    
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      
+      - name: Set up Python
+        uses: actions/setup-python@v4
+        with:
+          python-version: '3.11'
+      
+      - name: Install dependencies
+        run: |
+          pip install requests icalendar pytz
+      
+      - name: Query Grok and update calendar
+        id: grok_update
+        env:
+          GROK_API_KEY: ${{ secrets.GROK_API_KEY }}
+        run: python scripts/fetch_grok_events.py
+      
+      - name: Send email notification
+        if: always()
+        uses: dawidd6/action-send-mail@v3
+        with:
+          server_address: smtp.gmail.com
+          server_port: 465
+          username: ${{ secrets.EMAIL_USER }}
+          password: ${{ secrets.EMAIL_PASSWORD }}
+          subject: "📅 Weekly Grok Event Update"
+          to: xavier.debasquiat@gmail.com
+          from: ${{ secrets.EMAIL_USER }}
+          body: |
+            Weekly Grok Event Discovery Summary
+            =====================================
+            
+            Status: ${{ job.status }}
+            Events Added: ${{ steps.grok_update.outputs.events_added }}
+            Run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+            
+            Calendar: global_events_2026_2027.ics
+            Repository: https://github.com/${{ github.repository }}
+          secure: true
+      
+      - name: Commit and push changes
+        run: |
+          git config --local user.email "action@github.com"
+          git config --local user.name "GitHub Action"
+          git add global_events_2026_2027.ics
+          git commit -m "chore: add new events from Grok [automated]" || exit 0
+          git push
