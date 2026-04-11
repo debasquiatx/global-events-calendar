@@ -1,0 +1,214 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ical.marudot.com//iCal Event Maker
+X-WR-CALNAME:Major Global Events 2026-2027
+NAME:Major Global Events 2026-2027
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+DTSTAMP:20260411T105925Z
+UID:ST-FRANCIS-JUBILEE-2026@Grok
+DTSTART;VALUE=DATE:20260110
+DTEND;VALUE=DATE:20260111
+SUMMARY:Jubilee Year of St. Francis
+DESCRIPTION:Special Catholic Jubilee Year (800th anniversary of St. Francis of Assisi's death) emphasizing peace\, poverty\, and spiritual renewal with worldwide observances.
+LOCATION:Worldwide (centered in Assisi\, Italy)
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260411T105925Z
+UID:WEF-DAVOS-2026@Grok
+DTSTART;VALUE=DATE:20260119
+DTEND;VALUE=DATE:20260124
+SUMMARY:World Economic Forum Annual Meeting (Davos 2026)
+DESCRIPTION:Premier gathering of global leaders on economy\, geopolitics\, technology\, and cooperation.
+LOCATION:Davos-Klosters\, Switzerland
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260411T105925Z
+UID:CES-2026@Grok
+DTSTART;VALUE=DATE:20260106
+DTEND;VALUE=DATE:20260110
+SUMMARY:CES 2026 (Consumer Electronics Show)
+DESCRIPTION:Major tech event with significant automotive (EV\, autonomous) and industry implications.
+LOCATION:Las Vegas\, USA
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260411T105925Z
+UID:DETROIT-AUTO-2026@Grok
+DTSTART;VALUE=DATE:20260114
+DTEND;VALUE=DATE:20260125
+SUMMARY:Detroit Auto Show 2026
+DESCRIPTION:Key North American automotive showcase for new vehicles\, EVs\, and supply chain trends.
+LOCATION:Detroit\, USA
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260411T105925Z
+UID:NAPE-SUMMIT-2026@Grok
+DTSTART;VALUE=DATE:20260218
+DTEND;VALUE=DATE:20260220
+SUMMARY:NAPE Summit 2026
+DESCRIPTION:Major oil & gas upstream deal-making and networking event.
+LOCATION:Houston\, USA
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260411T105925Z
+UID:WINTER-OLYMPICS-2026@Grok
+DTSTART;VALUE=DATE:20260206
+DTEND;VALUE=DATE:20260222
+SUMMARY:Winter Olympics Milano Cortina 2026
+DESCRIPTION:Global sporting mega-event with soft-power and diplomatic dimensions.
+LOCATION:Milano Cortina\, Italy
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260411T105925Z
+UID:MUNICH-SEC-2026@Grok
+DTSTART;VALUE=DATE:20260213
+DTEND;VALUE=DATE:20260215
+SUMMARY:Munich Security Conference
+DESCRIPTION:Leading forum for international security policy and geopolitical dialogue.
+LOCATION:Munich\, Germany
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260411T105925Z
+UID:OTC-2026@Grok
+DTSTART;VALUE=DATE:20260504
+DTEND;VALUE=DATE:20260507
+SUMMARY:Offshore Technology Conference (OTC) 2026
+DESCRIPTION:World's largest offshore oil & gas event\, critical for energy security and technology.
+LOCATION:Houston\, USA
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260411T105925Z
+UID:HUNGARY-ELEC-2026@Grok
+DTSTART;VALUE=DATE:20260412
+DTEND;VALUE=DATE:20260413
+SUMMARY:Hungarian Parliamentary Election
+DESCRIPTION:Key election with implications for EU politics\, rule of law\, and NATO/Ukraine policy.
+LOCATION:Hungary
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260411T105925Z
+UID:G7-2026-01@Grok
+DTSTART;VALUE=DATE:20260614
+DTEND;VALUE=DATE:20260617
+SUMMARY:G7 Leaders Summit
+DESCRIPTION:Hosted by France in Évian-les-Bains. Focus on global economy\, security\, trade\, and climate.
+LOCATION:Évian-les-Bains\, France
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260411T105925Z
+UID:FIFA-WC-2026@Grok
+DTSTART;VALUE=DATE:20260611
+DTEND;VALUE=DATE:20260720
+SUMMARY:FIFA World Cup 2026
+DESCRIPTION:Global football mega-event across USA\, Canada\, Mexico with cultural and soft-power impact.
+LOCATION:USA\, Canada\, Mexico
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260411T105925Z
+UID:NATO-2026-01@Grok
+DTSTART;VALUE=DATE:20260707
+DTEND;VALUE=DATE:20260709
+SUMMARY:NATO Summit
+DESCRIPTION:Hosted in Ankara. Key discussions on Ukraine\, defense spending\, and alliance strategy.
+LOCATION:Ankara\, Turkey
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260411T105925Z
+UID:UNGA-2026-01@Grok
+DTSTART;VALUE=DATE:20260922
+DTEND;VALUE=DATE:20260929
+SUMMARY:UN General Assembly High-Level Debate
+DESCRIPTION:World leaders gather for the General Debate with major multilateral focus.
+LOCATION:New York\, USA
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260411T105925Z
+UID:SWEDEN-ELEC-2026@Grok
+DTSTART;VALUE=DATE:20260913
+DTEND;VALUE=DATE:20260914
+SUMMARY:Swedish General Election
+DESCRIPTION:Important indicator for Nordic and broader EU security trends.
+LOCATION:Sweden
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260411T105925Z
+UID:BRAZIL-ELEC-2026@Grok
+DTSTART;VALUE=DATE:20261004
+DTEND;VALUE=DATE:20261005
+SUMMARY:Brazilian General Election (First Round)
+DESCRIPTION:Significant for Latin America and global South dynamics (possible runoff ~Oct 25).
+LOCATION:Brazil
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260411T105925Z
+UID:US-MIDTERM-2026-01@Grok
+DTSTART;VALUE=DATE:20261103
+DTEND;VALUE=DATE:20261104
+SUMMARY:US Midterm Elections
+DESCRIPTION:Congressional elections with major potential impact on US foreign policy and energy agenda.
+LOCATION:United States
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260411T105925Z
+UID:COP31-2026-01@Grok
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261120
+SUMMARY:COP31 Climate Conference
+DESCRIPTION:UN climate negotiations in Antalya with direct implications for energy transition and oil & gas.
+LOCATION:Antalya\, Turkey
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260411T105925Z
+UID:G20-2026-01@Grok
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261216
+SUMMARY:G20 Leaders Summit
+DESCRIPTION:Hosted by the US in Miami. Focus on global economy and cooperation.
+LOCATION:Miami\, USA
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260411T105925Z
+UID:WEF-DAVOS-2027@Grok
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270123
+SUMMARY:World Economic Forum Annual Meeting (Davos 2027)
+DESCRIPTION:Global leaders discuss economy\, geopolitics\, and priorities.
+LOCATION:Davos-Klosters\, Switzerland
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260411T105925Z
+UID:FRANCE-PRES-2027@Grok
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:French Presidential Election (First Round)
+DESCRIPTION:Successor to Macron with major implications for EU integration\, NATO\, climate\, and energy policy (possible second round ~Apr 25).
+LOCATION:France
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260411T105925Z
+UID:WYD-SEOUL-2027@Grok
+DTSTART;VALUE=DATE:20270803
+DTEND;VALUE=DATE:20270808
+SUMMARY:World Youth Day Seoul 2027
+DESCRIPTION:Major international Catholic youth gathering with papal participation and global resonance.
+LOCATION:Seoul\, South Korea
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260411T105925Z
+UID:NATO-2027-01@Grok
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20271231
+SUMMARY:NATO Summit (Albania)
+DESCRIPTION:Hosted in Tirana (first time in Western Balkans). Exact dates still TBD as of April 2026.
+LOCATION:Tirana\, Albania
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20260411T105925Z
+UID:COP32-2027-01@Grok
+DTSTART;VALUE=DATE:20271108
+DTEND;VALUE=DATE:20271119
+SUMMARY:COP32 Climate Conference
+DESCRIPTION:UN climate conference hosted by Ethiopia with energy transition focus.
+LOCATION:Addis Ababa\, Ethiopia
+END:VEVENT
+END:VCALENDAR
