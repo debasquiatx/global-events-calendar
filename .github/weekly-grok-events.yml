@@ -1,0 +1,37 @@
+name: Weekly Grok Event Discovery
+
+on:
+  schedule:
+    - cron: '0 9 * * 1'
+  workflow_dispatch:
+
+jobs:
+  update-calendar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v4
+        with:
+          python-version: '3.11'
+      - run: pip install requests icalendar pytz
+      - env:
+          GROK_API_KEY: ${{ secrets.GROK_API_KEY }}
+        run: python scripts/fetch_grok_events.py
+      - uses: dawidd6/action-send-mail@v3
+        if: always()
+        with:
+          server_address: smtp.gmail.com
+          server_port: 465
+          username: ${{ secrets.EMAIL_USER }}
+          password: ${{ secrets.EMAIL_PASSWORD }}
+          subject: "📅 Weekly Grok Events Update"
+          to: xavier.debasquiat@gmail.com
+          from: ${{ secrets.EMAIL_USER }}
+          body: "Calendar updated with new events"
+          secure: true
+      - run: |
+          git config --local user.email "action@github.com"
+          git config --local user.name "GitHub Action"
+          git add global_events_2026_2027.ics
+          git commit -m "chore: add new Grok events [automated]" || exit 0
+          git push
